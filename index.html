@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Sneh Air • Cute Birthday Eve Boarding Pass to 18 🎀✈️</title>
+
+  <!-- Google Fonts: Rounded, playful, sweet storybook fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Nunito", "system-ui", "sans-serif"],
+            display: ["Fredoka", "cursive", "sans-serif"],
+            mono: ["JetBrains Mono", "monospace"],
+            hand: ["Caveat", "cursive"],
+          },
+          colors: {
+            cream: "#fffaf4",
+            strawberry: "#d93829",
+            peach: "#ffe6dc",
+            butter: "#fff3b0",
+            mint: "#d8f3dc",
+            skysoft: "#dbeafe",
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100vh;
+      background-color: #fff6ee;
+      color: #4a1c17;
+      font-family: "Nunito", system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Cute red-and-cream picnic gingham background inspired by the screenshots */
+    .gingham-bg {
+      background-color: #fff8f2;
+      background-image:
+        linear-gradient(90deg, rgba(226, 74, 59, 0.22) 50%, transparent 50%),
+        linear-gradient(rgba(226, 74, 59, 0.22) 50%, transparent 50%);
+      background-size: 36px 36px;
+    }
+
+    /* Glossy red pill buttons with white inner ring like the inspiration */
+    .cute-red-pill {
+      background: linear-gradient(180deg, #ef5343 0%, #c92a1d 100%);
+      border: 3px solid #ffffff;
+      box-shadow: 0 6px 0 #8f1b11, 0 10px 18px rgba(185, 28, 28, 0.28);
+      color: #ffffff;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .cute-red-pill:active {
+      transform: translateY(4px);
+      box-shadow: 0 2px 0 #8f1b11, 0 4px 8px rgba(185, 28, 28, 0.25);
+    }
+
+    .cute-cream-pill {
+      background: linear-gradient(180deg, #fffdf9 0%, #ffe8df 100%);
+      border: 3px solid #e24a3b;
+      box-shadow: 0 5px 0 #c92a1d;
+      color: #b82518;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .cute-cream-pill:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #c92a1d;
+    }
+
+    /* Character wiggle, bounce, and dramatic flip animations */
+    @keyframes cuteWiggle {
+      0%, 100% { transform: rotate(-4deg) translateY(0px); }
+      50% { transform: rotate(4deg) translateY(-5px); }
+    }
+
+    .char-wiggle {
+      animation: cuteWiggle 1.8s ease-in-out infinite;
+    }
+
+    @keyframes dramaticFlip {
+      0% { transform: rotate(0deg) scale(1); }
+      40% { transform: rotate(195deg) scale(1.1); }
+      100% { transform: rotate(180deg) scale(1); }
+    }
+
+    .char-upside-down {
+      animation: dramaticFlip 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    @keyframes floatEmoji {
+      0%, 100% { transform: translateY(0px) rotate(-6deg); }
+      50% { transform: translateY(-8px) rotate(8deg); }
+    }
+
+    .floating-sticker {
+      animation: floatEmoji var(--dur, 2.8s) ease-in-out var(--delay, 0s) infinite;
+      pointer-events: none;
+    }
+
+    @keyframes stubPop {
+      0% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(8px) rotate(1.5deg); }
+      100% { transform: translateY(4px) rotate(0.6deg); }
+    }
+
+    .stub-detached {
+      animation: stubPop 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .ticket-notch-left,
+    .ticket-notch-right {
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background-color: #fbe4dc;
+      border: 2px solid #e24a3b;
+      top: -12px;
+      z-index: 10;
+    }
+    .ticket-notch-left { left: -12px; }
+    .ticket-notch-right { right: -12px; }
+
+    .cute-barcode {
+      background: repeating-linear-gradient(
+        90deg,
+        #b82518 0px,
+        #b82518 2px,
+        transparent 2px,
+        transparent 5px,
+        #ef5343 5px,
+        #ef5343 8px,
+        transparent 8px,
+        transparent 11px,
+        #7f1d1d 11px,
+        #7f1d1d 12px,
+        transparent 12px,
+        transparent 15px
+      );
+    }
+  </style>
+</head>
+<body class="gingham-bg min-h-screen flex flex-col justify-between relative">
+
+  <!-- Cute Floating Stickers in the Background -->
+  <div id="floating-stickers-layer" class="fixed inset-0 pointer-events-none z-0 overflow-hidden"></div>
+
+  <!-- Top Cute Header -->
+  <header class="relative z-10 w-full max-w-[460px] mx-auto px-3.5 pt-3 pb-1 flex items-center justify-between gap-2">
+    <div class="px-3 py-1 rounded-full bg-[#fffaf4] border-2 border-[#e24a3b] shadow-sm text-xs font-extrabold text-[#c92a1d] flex items-center gap-1.5">
+      <span>🎀 SNEH AIR • EVE EXPRESS</span>
+    </div>
+    <button
+      id="chime-toggle-btn"
+      type="button"
+      onclick="toggleChimeAudio()"
+      class="px-3 py-1 rounded-full bg-[#fffaf4] hover:bg-[#ffe8df] border-2 border-[#e24a3b] shadow-sm text-xs font-extrabold text-[#c92a1d] transition cursor-pointer"
+    >
+      🔔 Chime: On
+    </button>
+  </header>
+
+  <!-- Main Cream Scrapbook Paper Stage -->
+  <main class="relative z-10 flex-1 w-full max-w-[450px] mx-auto px-3 py-2 flex flex-col justify-center">
+    <div
+      id="eve-paper-card"
+      class="w-full rounded-[32px] bg-[#fffaf4] border-[4px] border-[#e24a3b] shadow-[0_14px_0_rgba(201,42,29,0.22),0_20px_35px_rgba(127,29,29,0.16)] p-4 sm:p-5 relative overflow-hidden"
+    >
+      <!-- Decorative Corner Ribbons / Hearts -->
+      <span class="absolute top-2.5 left-3 text-base select-none">🍓</span>
+      <span class="absolute top-2.5 right-3 text-base select-none">💌</span>
+
+      <div id="boarding-app" class="w-full flex flex-col gap-3 pt-1"></div>
+    </div>
+  </main>
+
+  <!-- Cute Footer -->
+  <footer class="relative z-10 w-full text-center py-2">
+    <span class="inline-block px-3 py-0.5 rounded-full bg-[#fffaf4]/90 border border-[#e24a3b]/40 text-[11px] font-bold text-[#b82518]">
+      Birthday Eve Special • 7 Dec → 8 Dec • Turning 18! 🎂🎈✨
+    </span>
+  </footer>
+
+  <!-- Cute Custom Modal (Never uses alert/confirm) -->
+  <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#4a1c17]/60 backdrop-blur-xs p-4">
+    <div class="w-full max-w-sm rounded-[30px] bg-[#fffaf4] border-[4px] border-[#e24a3b] p-5 text-center shadow-2xl">
+      <div id="custom-modal-body" class="text-sm text-[#4a1c17] leading-relaxed"></div>
+      <button
+        id="custom-modal-ok"
+        type="button"
+        class="cute-red-pill mt-4 px-7 py-2 rounded-full font-display text-sm font-bold tracking-wide cursor-pointer"
+      >
+        YAY OKAY! 🍓✨
+      </button>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       1. APPLICATION STATE
+       ========================================================================= */
+    const state = {
+      step: "intro", // 'intro' -> 'howdare' -> 'excited' -> 'ticket' -> 'countdown' -> 'baggage' -> 'inflight' -> 'wishjar' -> 'landing'
+      stubTorn: false,
+      gateCleared: false,
+      passportStamped: false,
+      eveMood: "cozy", // 'cozy' | 'hyped' | 'sleepy'
+      baggageChecked: {
+        partyMood: false,
+        midnightHype: false,
+        cakeCravings: false,
+        chapter18Energy: false,
+      },
+      scanComplete: false,
+      selectedTreats: [],
+      pickedWishIndex: 0,
+      seatNoteOpened: false,
+      soundEnabled: true,
+    };
+
+    const EVE_WISHES = [
+      "May turning 18 bring you big smiles, calm nights, and zero stress all year long! 🎂✨",
+      "Tonight is just the warm-up—12:00 AM is where your 18th chapter officially shines! 🌟🎈",
+      "Sending you extra strawberries, good vibes, and endless reasons to laugh tonight! 🍓💖",
+      "Here’s to new adventures, sweet memories, and everything your heart wishes for at 18! 🎉🎀",
+    ];
+
+    const INFLIGHT_TREATS = [
+      {
+        id: "midnight-call",
+        icon: "📞",
+        title: "12:00 AM First Call",
+        tag: "VIP",
+        bg: "bg-[#ffe8df] border-[#f28482]",
+        desc: "First birthday wish the exact second the clock hits 8th Dec!",
+      },
+      {
+        id: "zero-no-day",
+        icon: "👑",
+        title: "Zero-No Pamper Pass",
+        tag: "SWEET",
+        bg: "bg-[#fff3b0] border-[#f4a261]",
+        desc: "Full day of extra pampering, cute compliments & zero arguing.",
+      },
+      {
+        id: "monster-treat",
+        icon: "🥤",
+        title: "Chilled Monster Treat",
+        tag: "YUM",
+        bg: "bg-[#d8f3dc] border-[#52b788]",
+        desc: "Redeemable for your favorite Monster drink on our next meet!",
+      },
+      {
+        id: "cozy-date",
+        icon: "🍓",
+        title: "Snacks & Music Date",
+        tag: "COZY",
+        bg: "bg-[#dbeafe] border-[#60a5fa]",
+        desc: "Your favorite songs, yummy snacks on me, and endless laughs.",
+      },
+    ];
+
+    /* =========================================================================
+       2. CUTE ANIMATED SHINCHAN CHARACTER ILLUSTRATIONS (WITH FALLBACKS)
+       ========================================================================= */
+    function renderCuteCharacter(mood = "wave") {
+      // Authentic Shinchan poses (waving, upside-down/shocked, and shy/blushing)
+      if (mood === "upsideDown") {
+        return `
+          <div class="char-upside-down mx-auto w-32 h-32 flex items-center justify-center select-none">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Crayon_Shin-chan.png/220px-Crayon_Shin-chan.png"
+              alt="Shinchan shocked"
+              class="w-full h-full object-contain drop-shadow-md"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+            />
+            <svg viewBox="0 0 140 140" class="w-full h-full drop-shadow-md hidden">
+              <rect x="46" y="84" width="48" height="22" rx="8" fill="#ffd166" stroke="#3d1e16" stroke-width="3.5" />
+              <line x1="70" y1="86" x2="70" y2="106" stroke="#3d1e16" stroke-width="3" />
+              <rect x="48" y="104" width="14" height="16" rx="6" fill="#ffcdb2" stroke="#3d1e16" stroke-width="3" />
+              <rect x="78" y="104" width="14" height="16" rx="6" fill="#ffcdb2" stroke="#3d1e16" stroke-width="3" />
+              <path d="M42 56 Q70 50 98 56 L94 86 L46 86 Z" fill="#e63946" stroke="#3d1e16" stroke-width="3.5" />
+              <path d="M43 60 L22 46" stroke="#ffcdb2" stroke-width="9" stroke-linecap="round" />
+              <path d="M97 60 L118 46" stroke="#ffcdb2" stroke-width="9" stroke-linecap="round" />
+              <path d="M35 37 C24 38, 22 54, 38 59 C52 63, 90 61, 95 46 C100 30, 85 17, 65 19 C49 20, 44 29, 35 37 Z" fill="#ffcdb2" stroke="#3d1e16" stroke-width="3.5" />
+              <path d="M46 27 C55 14, 86 15, 94 31 C83 25, 60 25, 46 27 Z" fill="#1e1411" />
+              <path d="M53 33 Q60 27 66 33" fill="none" stroke="#1e1411" stroke-width="4.5" stroke-linecap="round" />
+              <path d="M74 33 Q81 27 87 33" fill="none" stroke="#1e1411" stroke-width="4.5" stroke-linecap="round" />
+              <circle cx="60" cy="40" r="4" fill="#1e1411" />
+              <circle cx="80" cy="40" r="4" fill="#1e1411" />
+              <circle cx="45" cy="47" r="5" fill="#ff8fa3" opacity="0.8" />
+              <ellipse cx="68" cy="50" rx="5.5" ry="6.5" fill="#d93829" stroke="#3d1e16" stroke-width="2.5" />
+            </svg>
+          </div>
+        `;
+      }
+
+      if (mood === "shy") {
+        return `
+          <div class="char-wiggle mx-auto w-32 h-32 flex items-center justify-center select-none relative">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Crayon_Shin-chan.png/220px-Crayon_Shin-chan.png"
+              alt="Shinchan excited"
+              class="w-full h-full object-contain drop-shadow-md scale-x-[-1]"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+            />
+            <svg viewBox="0 0 140 140" class="w-full h-full drop-shadow-md hidden">
+              <rect x="46" y="88" width="48" height="22" rx="8" fill="#ffd166" stroke="#3d1e16" stroke-width="3.5" />
+              <line x1="70" y1="90" x2="70" y2="110" stroke="#3d1e16" stroke-width="3" />
+              <rect x="46" y="109" width="16" height="12" rx="6" fill="#ffd166" stroke="#3d1e16" stroke-width="3" />
+              <rect x="78" y="109" width="16" height="12" rx="6" fill="#ffd166" stroke="#3d1e16" stroke-width="3" />
+              <path d="M42 58 Q70 52 98 58 L94 90 L46 90 Z" fill="#e63946" stroke="#3d1e16" stroke-width="3.5" />
+              <path d="M44 64 Q58 78 68 74" fill="none" stroke="#ffcdb2" stroke-width="9" stroke-linecap="round" />
+              <path d="M96 64 Q82 78 72 74" fill="none" stroke="#ffcdb2" stroke-width="9" stroke-linecap="round" />
+              <path d="M35 38 C24 40, 24 56, 40 60 C55 63, 92 60, 96 44 C100 28, 84 18, 66 20 C50 22, 44 30, 35 38 Z" fill="#ffcdb2" stroke="#3d1e16" stroke-width="3.5" />
+              <path d="M48 27 C58 14, 88 16, 95 33 C82 26, 62 25, 48 27 Z" fill="#1e1411" />
+              <path d="M54 41 Q60 35 66 41" fill="none" stroke="#1e1411" stroke-width="3.5" stroke-linecap="round" />
+              <path d="M74 41 Q80 35 86 41" fill="none" stroke="#1e1411" stroke-width="3.5" stroke-linecap="round" />
+              <ellipse cx="45" cy="48" rx="6" ry="4" fill="#ff758f" opacity="0.85" />
+              <ellipse cx="89" cy="48" rx="5" ry="3.5" fill="#ff758f" opacity="0.85" />
+              <path d="M62 50 Q69 56 75 50" fill="none" stroke="#3d1e16" stroke-width="3" stroke-linecap="round" />
+            </svg>
+            <span class="absolute -top-1 right-2 text-lg">💕</span>
+          </div>
+        `;
+      }
+
+      // Default happy waving Shinchan
+      return `
+        <div class="char-wiggle mx-auto w-32 h-32 flex items-center justify-center select-none relative">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Crayon_Shin-chan.png/220px-Crayon_Shin-chan.png"
+            alt="Shinchan waving"
+            class="w-full h-full object-contain drop-shadow-md"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+          />
+          <svg viewBox="0 0 140 140" class="w-full h-full drop-shadow-md hidden">
+            <rect x="46" y="88" width="48" height="22" rx="8" fill="#ffd166" stroke="#3d1e16" stroke-width="3.5" />
+            <line x1="70" y1="90" x2="70" y2="110" stroke="#3d1e16" stroke-width="3" />
+            <rect x="46" y="109" width="16" height="12" rx="6" fill="#ffd166" stroke="#3d1e16" stroke-width="3" />
+            <rect x="78" y="109" width="16" height="12" rx="6" fill="#ffd166" stroke="#3d1e16" stroke-width="3" />
+            <path d="M42 58 Q70 52 98 58 L94 90 L46 90 Z" fill="#e63946" stroke="#3d1e16" stroke-width="3.5" />
+            <path d="M43 62 L23 42" stroke="#ffcdb2" stroke-width="9" stroke-linecap="round" />
+            <path d="M97 62 L114 75" stroke="#ffcdb2" stroke-width="9" stroke-linecap="round" />
+            <path d="M35 38 C24 40, 24 56, 40 60 C55 63, 92 60, 96 44 C100 28, 84 18, 66 20 C50 22, 44 30, 35 38 Z" fill="#ffcdb2" stroke="#3d1e16" stroke-width="3.5" />
+            <path d="M48 27 C58 14, 88 16, 95 33 C82 26, 62 25, 48 27 Z" fill="#1e1411" />
+            <path d="M53 34 Q60 28 66 34" fill="none" stroke="#1e1411" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M74 34 Q81 28 87 34" fill="none" stroke="#1e1411" stroke-width="4.5" stroke-linecap="round" />
+            <circle cx="60" cy="41" r="4" fill="#1e1411" />
+            <circle cx="80" cy="41" r="4" fill="#1e1411" />
+            <ellipse cx="45" cy="48" rx="5.5" ry="4" fill="#ff758f" opacity="0.8" />
+            <path d="M61 49 Q69 57 77 49" fill="none" stroke="#3d1e16" stroke-width="3" stroke-linecap="round" />
+          </svg>
+          <span class="absolute -top-1 right-2 text-lg">✨</span>
+        </div>
+      `;
+    }
+
+    /* =========================================================================
+       3. CUTE BELL CHIME & SOUND EFFECTS (WEB AUDIO API)
+       ========================================================================= */
+    function playCuteChime(type = "bell") {
+      if (!state.soundEnabled) return;
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        if (ctx.state === "suspended") ctx.resume().catch(() => {});
+
+        const now = ctx.currentTime;
+        const tone = (freq, delay, dur, peak = 0.08) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(freq, now + delay);
+          gain.gain.setValueAtTime(0.0001, now + delay);
+          gain.gain.linearRampToValueAtTime(peak, now + delay + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + delay + dur);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + delay);
+          osc.stop(now + delay + dur + 0.02);
+        };
+
+        if (type === "boing") {
+          tone(320, 0, 0.14, 0.08);
+          tone(220, 0.1, 0.2, 0.08);
+        } else if (type === "pop") {
+          tone(587.33, 0, 0.14, 0.08);
+          tone(880, 0.08, 0.22, 0.08);
+        } else {
+          tone(659.25, 0, 0.25, 0.07);
+          tone(783.99, 0.14, 0.3, 0.07);
+          tone(1046.5, 0.28, 0.45, 0.08);
+        }
+      } catch (_) {}
+    }
+
+    function toggleChimeAudio() {
+      state.soundEnabled = !state.soundEnabled;
+      const btn = document.getElementById("chime-toggle-btn");
+      if (btn) {
+        btn.textContent = state.soundEnabled ? "🔔 Chime: On" : "🔕 Chime: Off";
+      }
+      if (state.soundEnabled) playCuteChime("bell");
+    }
+
+    /* =========================================================================
+       4. FLOATING STICKERS & MODAL
+       ========================================================================= */
+    function initFloatingStickers() {
+      const layer = document.getElementById("floating-stickers-layer");
+      if (!layer) return;
+      const emojis = ["🍓", "🎀", "✨", "🧁", "💌", "🎈", "🌸", "💖", "✈️", "🎂"];
+      layer.innerHTML = "";
+      for (let i = 0; i < 18; i++) {
+        const el = document.createElement("span");
+        el.className = "floating-sticker absolute text-lg sm:text-xl opacity-75 select-none";
+        el.textContent = emojis[i % emojis.length];
+        el.style.left = ((i * 23 + 5) % 94) + "%";
+        el.style.top = ((i * 37 + 8) % 92) + "%";
+        el.style.setProperty("--dur", (2.5 + (i % 4) * 0.6) + "s");
+        el.style.setProperty("--delay", ((i % 5) * 0.35) + "s");
+        layer.appendChild(el);
+      }
+    }
+
+    function showModal(htmlBody, onClose) {
+      const modal = document.getElementById("custom-modal");
+      const bodyEl = document.getElementById("custom-modal-body");
+      const okBtn = document.getElementById("custom-modal-ok");
+      if (!modal || !bodyEl || !okBtn) return;
+
+      bodyEl.innerHTML = htmlBody;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+
+      const closeHandler = () => {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+        okBtn.removeEventListener("click", closeHandler);
+        if (typeof onClose === "function") onClose();
+      };
+      okBtn.addEventListener("click", closeHandler);
+    }
+
+    /* =========================================================================
+       5. RENDER STEPS (PLAYFUL INTRO -> BOARDING PASS -> EVE PERKS)
+       ========================================================================= */
+    const STEP_ORDER = ["intro", "howdare", "excited", "ticket", "countdown", "baggage", "inflight", "wishjar", "landing"];
+
+    function renderStepDots() {
+      const idx = STEP_ORDER.indexOf(state.step);
+      const currentPos = idx === -1 ? 0 : idx + 1;
+      return `
+        <div class="flex items-center justify-between gap-2 pb-1 mb-0.5 border-b border-[#e24a3b]/15">
+          <span class="font-mono text-[10px] font-extrabold text-[#c92a1d]">PAGE ${currentPos}/${STEP_ORDER.length}</span>
+          <div class="flex items-center gap-1">
+            ${STEP_ORDER.map((s, i) => `
+              <span class="h-1.5 rounded-full transition-all ${
+                i === idx ? "w-4 bg-[#e24a3b]" : i < idx ? "w-1.5 bg-[#f28482]" : "w-1.5 bg-[#ffe8df]"
+              }"></span>
+            `).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    function render() {
+      const root = document.getElementById("boarding-app");
+      if (!root) return;
+
+      let bodyHtml = "";
+      switch (state.step) {
+        case "intro":
+          bodyHtml = renderCuteIntroStep();
+          break;
+        case "howdare":
+          bodyHtml = renderHowDareStep();
+          break;
+        case "excited":
+          bodyHtml = renderAreYouExcitedStep();
+          break;
+        case "ticket":
+          bodyHtml = renderCuteBoardingPassStep();
+          break;
+        case "countdown":
+          bodyHtml = renderEveCountdownMoodStep();
+          break;
+        case "baggage":
+          bodyHtml = renderCuteBaggageStep();
+          break;
+        case "inflight":
+          bodyHtml = renderCuteInflightStep();
+          break;
+        case "wishjar":
+          bodyHtml = renderCuteWishJarStep();
+          break;
+        case "landing":
+        default:
+          bodyHtml = renderCuteLandingStep();
+          break;
+      }
+
+      root.innerHTML = renderStepDots() + bodyHtml;
+    }
+
+    // Playful Screen 1 (like screenshot 1: "I have made something for you... Do you wanna see it? YES / NO")
+    function renderCuteIntroStep() {
+      return `
+        <div class="text-center flex flex-col items-center py-2">
+          <p class="font-display text-xl sm:text-2xl font-bold text-[#c92a1d] leading-snug">
+            I have made something cute for your Birthday Eve! 🎀
+          </p>
+
+          <div class="my-2">
+            ${renderCuteCharacter("wave")}
+          </div>
+
+          <p class="font-display text-lg sm:text-xl font-bold text-[#9e1c12] mb-4">
+            Do you wanna see it, Sneh? 🍓✨
+          </p>
+
+          <div class="flex items-center justify-center gap-4">
+            <button
+              type="button"
+              onclick="goToStep('excited')"
+              class="cute-red-pill px-8 py-2.5 rounded-full font-display text-base sm:text-lg font-bold tracking-wider cursor-pointer"
+            >
+              YES 💖
+            </button>
+            <button
+              type="button"
+              onclick="triggerHowDare()"
+              class="cute-red-pill px-8 py-2.5 rounded-full font-display text-base sm:text-lg font-bold tracking-wider cursor-pointer"
+            >
+              NO 🙈
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function triggerHowDare() {
+      playCuteChime("boing");
+      state.step = "howdare";
+      render();
+    }
+
+    // Playful Screen 2 (like screenshot 2: "HOW DARE YOU! TRY AGAIN" with upside-down character)
+    function renderHowDareStep() {
+      return `
+        <div class="text-center flex flex-col items-center py-2">
+          <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#c92a1d] tracking-wide">
+            HOW DARE YOU! 😤💢
+          </p>
+          <p class="text-xs font-bold text-[#9e1c12] mt-0.5">
+            Clicking NO on your Birthday Eve?! Not allowed! 🍓
+          </p>
+
+          <div class="my-3">
+            ${renderCuteCharacter("upsideDown")}
+          </div>
+
+          <button
+            type="button"
+            onclick="goToStep('intro')"
+            class="cute-red-pill px-8 py-2.5 rounded-full font-display text-base font-bold tracking-wider cursor-pointer"
+          >
+            TRY AGAIN 🔁✨
+          </button>
+        </div>
+      `;
+    }
+
+    // Playful Screen 3 (like screenshot 3: "Are you really excited? YES / YES")
+    function renderAreYouExcitedStep() {
+      return `
+        <div class="text-center flex flex-col items-center py-2">
+          <p class="font-display text-2xl sm:text-3xl font-bold text-[#c92a1d]">
+            Are you really excited?! 🥰🎈
+          </p>
+          <p class="text-xs font-bold text-[#9e1c12] mt-1">
+            Only a few hours left until Chapter 18 begins! 🎂
+          </p>
+
+          <div class="my-2">
+            ${renderCuteCharacter("shy")}
+          </div>
+
+          <div class="flex items-center justify-center gap-4 mt-1">
+            <button
+              type="button"
+              onclick="goToStep('ticket')"
+              class="cute-red-pill px-8 py-2.5 rounded-full font-display text-base font-bold tracking-wider cursor-pointer"
+            >
+              YES! 🎉
+            </button>
+            <button
+              type="button"
+              onclick="goToStep('ticket')"
+              class="cute-red-pill px-8 py-2.5 rounded-full font-display text-base font-bold tracking-wider cursor-pointer"
+            >
+              YES!! 💖
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function goToStep(nextStep) {
+      if (!nextStep || !STEP_ORDER.includes(nextStep)) return;
+      state.step = nextStep;
+      playCuteChime("bell");
+      render();
+    }
+
+    // Step 4: Cute Boarding Pass where each action button hides after being clicked
+    // and the prompt explains what to click next step-by-step.
+    function renderCuteBoardingPassStep() {
+      let promptText = "Click Tear Stub to detach your boarding stub!";
+      if (state.stubTorn && !state.gateCleared) {
+        promptText = "Stub done! Now click Gate Pass for gate clearance!";
+      } else if (state.stubTorn && state.gateCleared && !state.passportStamped) {
+        promptText = "Gate done! Now click Stamp Pass for your 18th stamp!";
+      } else if (state.stubTorn && state.gateCleared && state.passportStamped) {
+        promptText = "Stamp done! All set — click Continue to head to the countdown!";
+      }
+
+      return `
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="font-mono text-[10px] font-extrabold text-[#e24a3b]">BOARDING PASS • SN-18</p>
+              <h2 class="font-display text-xl font-bold text-[#b82518]">Flight to 18 ✈️🍓</h2>
+            </div>
+            <button
+              type="button"
+              onclick="goToStep('excited')"
+              class="cute-cream-pill px-3 py-1 rounded-full text-xs font-extrabold cursor-pointer"
+            >
+              ← Back
+            </button>
+          </div>
+
+          <div class="rounded-2xl bg-white border-[2.5px] border-[#e24a3b] overflow-hidden shadow-xs">
+            <div class="bg-[#e24a3b] px-3.5 py-2 flex items-center justify-between text-white font-mono">
+              <span class="text-[11px] font-extrabold">SNEH AIR • EVE EXPRESS</span>
+              <span class="text-[10px] font-extrabold bg-[#fff3b0] text-[#c92a1d] px-2.5 py-0.5 rounded-full">
+                FLIGHT SN-18
+              </span>
+            </div>
+
+            <div class="p-3.5 flex items-center justify-between gap-2 border-b border-dashed border-[#e24a3b]/50">
+              <div>
+                <p class="font-mono text-[10px] font-bold text-[#9e1c12]">FROM</p>
+                <p class="font-display text-lg font-extrabold text-[#c92a1d]">SEV17</p>
+                <p class="text-[10px] font-bold text-[#7f1d1d]">7 Dec Eve</p>
+              </div>
+              <div class="flex-1 text-center font-mono text-xs font-extrabold text-[#e24a3b]">
+                --- ✈️ ---
+              </div>
+              <div class="text-right">
+                <p class="font-mono text-[10px] font-bold text-[#9e1c12]">TO</p>
+                <p class="font-display text-lg font-extrabold text-[#c92a1d]">EGT18</p>
+                <p class="text-[10px] font-bold text-[#7f1d1d]">12:00 AM • 8 Dec</p>
+              </div>
+            </div>
+
+            <div class="relative px-3.5 py-2.5 bg-[#fffaf4] flex items-center justify-between gap-2 ${state.stubTorn ? "stub-detached" : ""}">
+              <span class="ticket-notch-left"></span>
+              <span class="ticket-notch-right"></span>
+              <div class="cute-barcode h-7 w-24 rounded-sm opacity-85"></div>
+              <span class="font-mono text-[10px] font-extrabold px-2.5 py-1 rounded-full bg-[#ffe8df] text-[#b82518]">
+                SEAT 18A
+              </span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white/95 border-2 border-[#f28482] px-3 py-2 flex items-center justify-between gap-2 font-mono text-[10px] font-extrabold text-[#b82518]">
+            <span>${state.stubTorn ? "✂️ TORN ✓" : "✂️ STUB"}</span>
+            <span>${state.gateCleared ? "🚪 GATE ✓" : "🚪 GATE"}</span>
+            <span>${state.passportStamped ? "🛂 STAMPED ✓" : "🛂 STAMP"}</span>
+          </div>
+
+          <p class="text-xs font-extrabold text-center text-[#b82518] bg-[#ffe8df] border border-[#f28482] rounded-xl py-2 px-3">
+            ${promptText}
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            ${
+              !state.stubTorn
+                ? `<button
+                     type="button"
+                     onclick="tearBoardingStub()"
+                     class="cute-cream-pill px-4 py-2 rounded-full text-xs font-extrabold cursor-pointer"
+                   >
+                     ✂️ Tear Stub
+                   </button>`
+                : ""
+            }
+            ${
+              state.stubTorn && !state.gateCleared
+                ? `<button
+                     type="button"
+                     onclick="clearGatePass()"
+                     class="cute-cream-pill px-4 py-2 rounded-full text-xs font-extrabold cursor-pointer"
+                   >
+                     🚪 Gate Pass
+                   </button>`
+                : ""
+            }
+            ${
+              state.stubTorn && state.gateCleared && !state.passportStamped
+                ? `<button
+                     type="button"
+                     onclick="stampBoardingPass()"
+                     class="cute-cream-pill px-4 py-2 rounded-full text-xs font-extrabold cursor-pointer"
+                   >
+                     🛂 Stamp Pass
+                   </button>`
+                : ""
+            }
+          </div>
+
+          <button
+            type="button"
+            onclick="goToStep('countdown')"
+            class="cute-red-pill w-full py-2.5 rounded-full font-display text-sm font-bold cursor-pointer"
+          >
+            Continue to Eve Countdown → ⏳✨
+          </button>
+        </div>
+      `;
+    }
+
+    function tearBoardingStub() {
+      state.stubTorn = true;
+      playCuteChime("pop");
+      render();
+    }
+
+    function clearGatePass() {
+      state.gateCleared = true;
+      playCuteChime("pop");
+      render();
+    }
+
+    function stampBoardingPass() {
+      state.passportStamped = true;
+      playCuteChime("bell");
+      render();
+    }
+
+    // Step 5: Live Eve Countdown to 12:00 AM (8th Dec) & Cute Vibe Picker
+    function getEveCountdownParts() {
+      const now = new Date();
+      // Target midnight at the start of 8th December (matching current year or next 8th Dec)
+      let targetYear = now.getFullYear();
+      let target = new Date(targetYear, 11, 8, 0, 0, 0, 0);
+      if (target.getTime() <= now.getTime()) {
+        targetYear += 1;
+        target = new Date(targetYear, 11, 8, 0, 0, 0, 0);
+      }
+
+      const diffMs = Math.max(0, target.getTime() - now.getTime());
+      const totalSeconds = Math.floor(diffMs / 1000);
+      const hours = Math.floor(totalSeconds / 3600);
+      const minutes = Math.floor((totalSeconds % 3600) / 60);
+      const seconds = totalSeconds % 60;
+      const pad = (n) => String(n).padStart(2, "0");
+
+      return {
+        hours: pad(hours),
+        minutes: pad(minutes),
+        seconds: pad(seconds),
+      };
+    }
+
+    function renderEveCountdownMoodStep() {
+      const cd = getEveCountdownParts();
+      const moods = [
+        { id: "cozy", label: "Cozy & Sweet 🍓", note: "Warm blanket, sweet chats & cute eve vibes!" },
+        { id: "hyped", label: "Super Hyped 🎉", note: "Counting down every second till 12:00 AM!" },
+        { id: "sleepy", label: "Chill & Dreamy 🌙", note: "Soft lights, gentle smiles & resting up for 18!" },
+      ];
+      const activeMood = moods.find((m) => m.id === state.eveMood) || moods[0];
+
+      return `
+        <div class="flex flex-col items-center text-center gap-3 py-1">
+          <div class="w-full flex items-center justify-between">
+            <button
+              type="button"
+              onclick="goToStep('ticket')"
+              class="cute-cream-pill px-3 py-1 rounded-full text-xs font-extrabold cursor-pointer"
+            >
+              ← Ticket
+            </button>
+            <span class="font-mono text-[10px] font-extrabold text-[#e24a3b]">EVE CLOCK • 12:00 AM</span>
+            <span class="w-12"></span>
+          </div>
+
+          <h2 class="font-display text-xl font-bold text-[#b82518]">
+            Countdown to Chapter 18! ⏳🎂
+          </h2>
+
+          <div class="w-full rounded-2xl bg-[#ffe8df] border-2 border-[#e24a3b] p-3">
+            <div class="grid grid-cols-3 gap-2 font-mono">
+              <div class="rounded-xl bg-white border border-[#f28482] py-2">
+                <p class="text-xl font-extrabold text-[#c92a1d]">${cd.hours}</p>
+                <p class="text-[10px] font-bold text-[#7f1d1d]/80">HOURS</p>
+              </div>
+              <div class="rounded-xl bg-white border border-[#f28482] py-2">
+                <p class="text-xl font-extrabold text-[#c92a1d]">${cd.minutes}</p>
+                <p class="text-[10px] font-bold text-[#7f1d1d]/80">MINS</p>
+              </div>
+              <div class="rounded-xl bg-white border border-[#f28482] py-2">
+                <p class="text-xl font-extrabold text-[#c92a1d]">${cd.seconds}</p>
+                <p class="text-[10px] font-bold text-[#7f1d1d]/80">SECS</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full text-left">
+            <p class="text-xs font-extrabold text-[#b82518] mb-1.5">Pick your Birthday Eve mood tonight:</p>
+            <div class="grid grid-cols-3 gap-1.5">
+              ${moods
+                .map(
+                  (m) => `
+                <button
+                  type="button"
+                  onclick="setEveMood('${m.id}')"
+                  class="rounded-xl px-2 py-2 text-[11px] font-extrabold border-2 transition cursor-pointer ${
+                    state.eveMood === m.id
+                      ? "bg-[#fff3b0] border-[#e24a3b] text-[#b82518]"
+                      : "bg-white border-[#f28482]/50 text-[#4a1c17]"
+                  }"
+                >
+                  ${m.label}
+                </button>
+              `
+                )
+                .join("")}
+            </div>
+            <p class="text-[11px] font-bold text-[#7f1d1d] mt-2 text-center bg-[#fffaf4] rounded-xl py-1.5 px-2 border border-[#f28482]/40">
+              ${activeMood.note}
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onclick="event.preventDefault(); goToStep('baggage');"
+            class="cute-red-pill w-full py-2.5 rounded-full font-display text-sm font-bold cursor-pointer"
+          >
+            Next: Carry-On Check → 🎒✨
+          </button>
+        </div>
+      `;
+    }
+
+    function setEveMood(moodId) {
+      state.eveMood = moodId;
+      playCuteChime("pop");
+      render();
+    }
+
+    // Step 5B: Fun Birthday Eve Carry-On Checklist & Scan
+    function renderCuteBaggageStep() {
+      const items = [
+        { key: "partyMood", icon: "🎈", label: "Birthday Eve Party Mood" },
+        { key: "midnightHype", icon: "⏰", label: "Midnight 12:00 AM Hype" },
+        { key: "cakeCravings", icon: "🍰", label: "Sweet Cake & Treat Cravings" },
+        { key: "chapter18Energy", icon: "🌟", label: "Brand New 18th Year Energy" },
+      ];
+
+      const checkedCount = Object.values(state.baggageChecked).filter(Boolean).length;
+
+      return `
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="font-mono text-[10px] font-extrabold text-[#e24a3b]">EVE CARRY-ON CHECK</p>
+              <h2 class="font-display text-xl font-bold text-[#b82518]">Pack Your Eve Bag! 🎒🍓</h2>
+            </div>
+            <button
+              type="button"
+              onclick="goToStep('countdown')"
+              class="cute-cream-pill px-3 py-1 rounded-full text-xs font-extrabold cursor-pointer"
+            >
+              ← Clock
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 gap-2">
+            ${items
+              .map((item) => {
+                const isChecked = Boolean(state.baggageChecked[item.key]);
+                return `
+                  <button
+                    type="button"
+                    onclick="toggleBaggageItem('${item.key}')"
+                    class="w-full rounded-2xl px-3.5 py-2.5 border-2 flex items-center justify-between text-left transition cursor-pointer ${
+                      isChecked
+                        ? "bg-[#d8f3dc] border-[#2a9d8f] text-[#1b4332]"
+                        : "bg-white border-[#f28482]/60 hover:border-[#e24a3b] text-[#4a1c17]"
+                    }"
+                  >
+                    <span class="text-xs sm:text-sm font-extrabold flex items-center gap-2">
+                      <span class="text-base">${item.icon}</span>
+                      <span>${item.label}</span>
+                    </span>
+                    <span class="font-mono text-[11px] font-extrabold px-2 py-0.5 rounded-full ${
+                      isChecked ? "bg-[#2a9d8f] text-white" : "bg-[#ffe8df] text-[#c92a1d]"
+                    }">
+                      ${isChecked ? "Packed ✓" : "+ Pack"}
+                    </span>
+                  </button>
+                `;
+              })
+              .join("")}
+          </div>
+
+          <button
+            type="button"
+            onclick="runCarryOnScan()"
+            class="cute-red-pill w-full py-2.5 rounded-full font-display text-sm font-bold cursor-pointer"
+          >
+            ${state.scanComplete ? "Bag Cleared! View Eve Perks → 🧁" : `Scan Carry-On (${checkedCount}/4 Packed) ✨`}
+          </button>
+        </div>
+      `;
+    }
+
+    function toggleBaggageItem(key) {
+      state.baggageChecked[key] = !state.baggageChecked[key];
+      state.scanComplete = false;
+      playCuteChime("pop");
+      render();
+    }
+
+    function runCarryOnScan() {
+      const checkedCount = Object.values(state.baggageChecked).filter(Boolean).length;
+      if (checkedCount < 4) {
+        playCuteChime("boing");
+        showModal(
+          `<p class="text-2xl mb-1">🎒🍓</p>
+           <p class="font-display text-lg font-bold text-[#c92a1d]">Pack all 4 cute items first!</p>
+           <p class="text-xs font-bold text-[#4a1c17] mt-1">You have packed ${checkedCount} out of 4 Birthday Eve items.</p>`
+        );
+        return;
+      }
+
+      state.scanComplete = true;
+      playCuteChime("bell");
+      goToStep("inflight");
+    }
+
+    // Step 6: In-Flight Sweet Perks & Seat-Pocket Note
+    function renderCuteInflightStep() {
+      const cards = INFLIGHT_TREATS.map((item) => {
+        const picked = state.selectedTreats.includes(item.id);
+        return `
+          <button
+            type="button"
+            onclick="toggleTreat('${item.id}')"
+            class="rounded-2xl p-3 text-left border-2 transition cursor-pointer flex flex-col justify-between ${
+              picked
+                ? `${item.bg} border-[#e24a3b] shadow-sm scale-[1.01]`
+                : "bg-white border-[#f28482]/50 hover:border-[#e24a3b]"
+            }"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-xl">${item.icon}</span>
+                <span class="font-mono text-[9px] px-2 py-0.5 rounded-full font-extrabold ${
+                  picked ? "bg-[#2a9d8f] text-white" : "bg-[#ffe8df] text-[#c92a1d]"
+                }">
+                  ${picked ? "CLAIMED ✓" : item.tag}
+                </span>
+              </div>
+              <p class="text-xs font-extrabold text-[#4a1c17]">${item.title}</p>
+              <p class="text-[11px] font-semibold text-[#7f1d1d]/85 mt-1 leading-snug">${item.desc}</p>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      return `
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="font-mono text-[10px] font-extrabold text-[#e24a3b]">IN THE CLOUDS • EVE MENU</p>
+              <h2 class="font-display text-xl font-bold text-[#b82518]">Sweet Eve Perks 🧁🎈</h2>
+            </div>
+            <button
+              type="button"
+              onclick="goToStep('baggage')"
+              class="cute-cream-pill px-3 py-1 rounded-full text-xs font-extrabold cursor-pointer"
+            >
+              ← Gate
+            </button>
+          </div>
+
+          <p class="text-xs font-bold text-[#7f1d1d]">
+            Tap to claim your complimentary Birthday Eve &amp; Tomorrow treats:
+          </p>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            ${cards}
+          </div>
+
+          <!-- Seat Pocket Cute Note -->
+          <button
+            type="button"
+            onclick="openSeatPocketNote()"
+            class="w-full rounded-2xl bg-[#fff3b0] hover:bg-[#ffea85] border-2 border-[#e24a3b] px-4 py-2.5 flex items-center justify-between cursor-pointer transition"
+          >
+            <span class="text-xs font-extrabold text-[#b82518]">💌 Secret Seat-Pocket Note For You</span>
+            <span class="text-xs font-extrabold text-[#e24a3b]">${state.seatNoteOpened ? "Read Again ↗" : "Open ↗"}</span>
+          </button>
+
+          <button
+            type="button"
+            onclick="goToStep('wishjar')"
+            class="cute-red-pill w-full py-2.5 rounded-full font-display text-sm font-bold cursor-pointer"
+          >
+            Next: Cute Wish Jar → 🫙✨
+          </button>
+        </div>
+      `;
+    }
+
+    function toggleTreat(id) {
+      if (state.selectedTreats.includes(id)) {
+        state.selectedTreats = state.selectedTreats.filter((x) => x !== id);
+      } else {
+        state.selectedTreats.push(id);
+        playCuteChime("pop");
+      }
+      render();
+    }
+
+    function openSeatPocketNote() {
+      state.seatNoteOpened = true;
+      playCuteChime("bell");
+      showModal(
+        `<p class="font-hand text-3xl text-[#e24a3b] mb-1">A Little Eve Note 🍓💌</p>
+         <p class="text-xs sm:text-sm font-bold text-[#4a1c17] leading-relaxed">
+           Before the clock strikes 12:00 AM tonight, I just wanted to remind you how much I adore you! Enjoy the last few hours of 17, Sneh — turning 18 is going to be SO good to you! 🎂💖✨
+         </p>`,
+        () => render()
+      );
+    }
+
+    // New Cute Slide: Interactive Birthday Eve Wish Jar
+    function renderCuteWishJarStep() {
+      const currentWish = EVE_WISHES[state.pickedWishIndex % EVE_WISHES.length];
+      return `
+        <div class="flex flex-col items-center text-center gap-3 py-1">
+          <div class="w-full flex items-center justify-between">
+            <button
+              type="button"
+              onclick="goToStep('inflight')"
+              class="cute-cream-pill px-3 py-1 rounded-full text-xs font-extrabold cursor-pointer"
+            >
+              ← Perks
+            </button>
+            <span class="font-mono text-[10px] font-extrabold text-[#e24a3b]">WISH #${(state.pickedWishIndex % EVE_WISHES.length) + 1}/${EVE_WISHES.length}</span>
+            <span class="w-12"></span>
+          </div>
+
+          <div class="text-4xl char-wiggle select-none">🫙✨</div>
+          <h2 class="font-display text-xl font-bold text-[#b82518]">Cute Eve Wish Jar 🍓🎀</h2>
+
+          <div class="w-full rounded-2xl bg-[#fff3b0]/85 border-2 border-[#e24a3b] p-3.5 min-h-[78px] flex items-center justify-center">
+            <p class="text-xs sm:text-sm font-extrabold text-[#4a1c17] leading-relaxed">
+              “${currentWish}”
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onclick="pullNextEveWish()"
+            class="cute-cream-pill px-6 py-2 rounded-full font-display text-xs sm:text-sm font-bold cursor-pointer"
+          >
+            Pull Another Cute Wish ✨
+          </button>
+
+          <button
+            type="button"
+            onclick="goToStep('landing')"
+            class="cute-red-pill w-full py-2.5 rounded-full font-display text-sm font-bold cursor-pointer"
+          >
+            Final Birthday Eve Pass → 🎂💖
+          </button>
+        </div>
+      `;
+    }
+
+    function pullNextEveWish() {
+      state.pickedWishIndex += 1;
+      playCuteChime("pop");
+      render();
+    }
+
+    // Step 7: Cute Final Celebration Landing Card + Stamped & Torn Boarding Pass Recap
+    function renderCuteLandingStep() {
+      const claimedCount = state.selectedTreats.length;
+      const claimedTitles = INFLIGHT_TREATS.filter((m) => state.selectedTreats.includes(m.id))
+        .map((m) => `${m.icon} ${m.title}`)
+        .join(" • ");
+
+      return `
+        <div class="text-center flex flex-col items-center gap-2.5 py-1">
+          ${renderCuteCharacter("shy")}
+
+          <div>
+            <span class="inline-block px-3 py-0.5 rounded-full bg-[#d8f3dc] border border-[#2a9d8f] text-[10px] font-extrabold text-[#1b4332]">
+              LANDING AT 12:00 AM • 8TH DEC
+            </span>
+            <h2 class="font-display text-2xl font-bold text-[#c92a1d] mt-1">
+              Happy Birthday Eve, Sneh! 🎂🍓
+            </h2>
+          </div>
+
+          <p class="text-xs sm:text-sm font-bold text-[#4a1c17] leading-relaxed">
+            Your cute pass to 18 is officially stamped! Keep your phone close tonight at 12:00 AM for your real birthday surprise 💖🎈✨
+          </p>
+
+          <!-- Final Stamped & Torn Boarding Pass Recap -->
+          <div class="w-full rounded-2xl bg-white border-[2.5px] border-[#e24a3b] overflow-hidden text-left shadow-xs">
+            <div class="bg-[#e24a3b] px-3 py-1.5 flex items-center justify-between text-white font-mono">
+              <span class="text-[10px] font-extrabold">SNEH AIR • SN-18</span>
+              <span class="text-[10px] font-extrabold bg-[#fff3b0] text-[#c92a1d] px-2 py-0.5 rounded-full">
+                ${state.passportStamped ? "🛂 STAMPED 18" : "BOARDED"}
+              </span>
+            </div>
+            <div class="p-2.5 flex items-center justify-between gap-2 font-mono">
+              <div>
+                <p class="text-sm font-extrabold text-[#c92a1d]">SEV17 → EGT18</p>
+                <p class="text-[10px] font-bold text-[#4a1c17]">
+                  Gate CUPCAKE-08 • ${state.gateCleared ? "Cleared ✓" : "Ready"}
+                </p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-[#fff3b0] border border-dashed border-[#e24a3b] text-[10px] font-extrabold text-[#b82518]">
+                ${state.stubTorn ? "✂️ STUB TORN" : "STUB ATTACHED"}
+              </span>
+            </div>
+          </div>
+
+          <div class="w-full rounded-2xl bg-[#ffe8df]/75 border-2 border-[#f28482] p-3 text-left">
+            <p class="font-mono text-[10px] font-extrabold text-[#c92a1d] mb-1">
+              YOUR CLAIMED PERKS (${claimedCount}/4):
+            </p>
+            <p class="text-xs font-extrabold text-[#4a1c17] leading-relaxed">
+              ${claimedCount > 0 ? claimedTitles : "All Sweet Birthday Perks Unlocked Automatically! 🍓🎂"}
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onclick="goToStep('intro')"
+            class="cute-cream-pill mt-1 px-6 py-2 rounded-full text-xs font-extrabold cursor-pointer"
+          >
+            🔄 Replay Cute Eve Pass
+          </button>
+        </div>
+      `;
+    }
+
+    /* =========================================================================
+       6. INIT
+       ========================================================================= */
+    window.addEventListener("DOMContentLoaded", () => {
+      initFloatingStickers();
+      render();
+      setInterval(() => {
+        if (state.step === "countdown") {
+          render();
+        }
+      }, 1000);
+    });
+  </script>
+</body>
+</html>
